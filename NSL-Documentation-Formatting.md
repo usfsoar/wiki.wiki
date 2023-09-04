@@ -33,4 +33,6 @@ In the NSL handbook, NASA will outline what needs to be included in each documen
 
 ![Screenshot 2023-09-03 234058](https://github.com/usfsoar/wiki/assets/138618297/cee4a544-5610-4f43-8942-757cf92ae2b4)
 
+In the above screenshot, there are 3 notes made.
 
+1. 
