@@ -37,4 +37,6 @@ In the above screenshot, there are 3 notes made.
 
 1. The NSL outline gives some indication as to how the parent/section/subsection layout should exist. The first parent point is "General Information", which we include on the document on the right hand side
 2. Points a and b are not included in the document. NASA is giving us information here that does not need to be included on the document, so we leave it out.
-3. The following points ARE indicative of content that is required on the document. We add sections here under the parent point to reflect this.
+3. The following points ARE indicative of content that is required on the document. We add sections here under the parent point to reflect this. Points d-h are grouped under "Team information" while point i is given its own section (below).
+
+![image](https://github.com/usfsoar/wiki/assets/138618297/55d75877-5431-4ac2-998e-67798e175450)
