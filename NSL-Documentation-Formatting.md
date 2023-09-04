@@ -56,4 +56,8 @@ Some common mistakes are:
 
 Note that the figure is center-aligned with the indentation of the current section, and NOT center-aligned with respect to the entire page. If the figure is too large to fit with the section indentation, you may slide the indent ruler to create space. Honestly, do this at your own discretion and just make it look neat.
 
+**IMPORTANT!!!!** Give the figure label the "Heading 4" style, as this will let you filter a table of contents to selectively show just figure labels and really helps to create a Table of Figures (NASA has pushed very hard for us to include this recently).
+
 # Table formatting
+
+Like figures
