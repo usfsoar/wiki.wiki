@@ -13,7 +13,7 @@ USF SOAR formatting follows typical format conventions. These should be the defa
 
 # Use of heading styles
 
-Within the template there are three pre-established headings: Heading 1, 2, and 3.
+Within the template there are three pre-established headings: Heading 1, 2, and 3 (Heading 4 and 5 are used to label figures and tables)
 
 ![image](https://github.com/usfsoar/wiki/assets/138618297/7a60f87b-1080-4877-bf92-caf8fdc44d20)
 
@@ -43,5 +43,20 @@ In the above screenshot, there are 3 notes made.
 ![image](https://github.com/usfsoar/wiki/assets/138618297/55d75877-5431-4ac2-998e-67798e175450)
 
 # Figure formatting
+
+Figures follow standard IEEE formatting regarding the figure label. This means, the figure is labeled like this:
+
+Fig. X: Figure description.
+
+Below is an example of a correctly labeled figure.
+
+![image](https://github.com/usfsoar/wiki/assets/138618297/c5acd5b4-8416-4b6f-bc33-d109c8cabffe)
+
+Some common mistakes are:
+
+* Omitting the period after "Fig"
+* Omitting the period after the figure description.
+* Giving the figure description title case (the figure label is essentially a sentence, so give it sentence case capitalization)
+
 
 # Table formatting
