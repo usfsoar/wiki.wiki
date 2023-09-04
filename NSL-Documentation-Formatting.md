@@ -19,9 +19,9 @@ Within the template there are three pre-established headings: Heading 1, 2, and 
 
 The appropriate use of these is outlined below.
 
-* Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.) 
-* Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.)
-* Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.)
+* Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.). This heading style is given the TITLE CASE (ie, major words are given a capital first letter)
+* Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.). This heading style is given the SENTENCE CASE (ie, only the first letter of the first word is capital)
+* Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.) This heading style is given the SENTENCE CASE (ie, only the first letter of the first word is capital)
 * All body text is written in the "Normal Text" style. When appropriate, body text may be placed under any heading (ie, the content does not HAVE to go down to Heading 3 for there to be body text. If the document requirements make sense to have body text under Heading 1, then do so.
 
 The template shows the appropriate use of header and body text styles below:
