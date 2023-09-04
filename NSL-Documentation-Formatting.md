@@ -44,9 +44,9 @@ In the above screenshot, there are 3 notes made.
 
 # Figure formatting
 
-Figures follow standard IEEE formatting regarding the figure label. Below is an example of a correctly labeled figure.
+Figures follow standard IEEE formatting regarding the figure label (below the figure). Below is an example of a correctly labeled figure.
 
-![image](https://github.com/usfsoar/wiki/assets/138618297/c5acd5b4-8416-4b6f-bc33-d109c8cabffe)
+![image](https://github.com/usfsoar/wiki/assets/138618297/162f5b7f-e6e8-4f02-8b6f-c18465664ba5)
 
 Some common mistakes are:
 
@@ -60,4 +60,12 @@ Note that the figure is center-aligned with the indentation of the current secti
 
 # Table formatting
 
-Like figures
+Like figures, tables also follow the IEEE standard (above the table). Below is an example of a correctly formatted table.
+
+![image](https://github.com/usfsoar/wiki/assets/138618297/6152b652-cc6e-444a-b0a4-65a1f381568a)
+
+
+The common mistakes are similar to the figure label mistakes. These include:
+
+* Omitting the period after the table description
+* Giving the table description title case (the figure label is essentially a sentence, so give it sentence case capitalization)
