@@ -69,3 +69,5 @@ The common mistakes are similar to the figure label mistakes. These include:
 
 * Omitting the period after the table description
 * Giving the table description title case (the figure label is essentially a sentence, so give it sentence case capitalization)
+
+**IMPORTANT!!!!** Give the table label the "Heading 5" style, as this will let you filter a table of contents to selectively show just table labels and really helps to create a Table of Tables (NASA has pushed very hard for us to include this recently).
