@@ -11,4 +11,8 @@ The appropriate use of these is outlined below.
 * Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.) 
 * Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.)
 * Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.)
-* All body text is written in the "Normal Text" style.
+* All body text is written in the "Normal Text" style. When appropriate, body text may be placed under any heading (ie, the content does not HAVE to go down to Heading 3 for there to be body text. If the document requirements make sense to have body text under Heading 1, then do so.
+
+The template shows the appropriate use of header and body text styles below:
+
+![image](https://github.com/usfsoar/wiki/assets/138618297/22117a11-d32e-4bd7-95ef-a9e3a5299e98)
