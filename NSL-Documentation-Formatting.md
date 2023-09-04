@@ -31,4 +31,5 @@ The template shows the appropriate use of header and body text styles below:
 
 In the NSL handbook, NASA will outline what needs to be included in each document using itemized lists. Some items are not used for content (for example, if they are clarifying a previous item or are providing additional information). We must then take their list and pare it down to what is needed. See the below example.
 
-![Screenshot 2023-09-03 232012](https://github.com/usfsoar/wiki/assets/138618297/2fc9bf30-6fda-4b06-b59d-18e66fbf521c)
+![Screenshot 2023-09-03 231551](https://github.com/usfsoar/wiki/assets/138618297/1f2a9e21-6006-4588-9107-7d3cdc196506)
+
