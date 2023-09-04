@@ -1,0 +1,9 @@
+NSL documentation is a key component of the scoring rubric within the NSL competition. Beyond the necessity to net higher document grades, it is good practice to establish and utilize a standard format of written documentation. This wiki page will outline the guidelines to this, using the 2023-24 NASA Student Launch proposal as a guideline. This document was prepared using Google Docs, although later development of a LaTeX format would be ideal. The Google Docs template is available at https://docs.google.com/document/d/1MSv2ST7p-0ZJ38n92nHK9HGyZPMGiPsUaUg6IS0WpWU/edit?usp=sharing and you may create a copy and start your own document.
+
+# Use of header labels
+
+Within the template there are three pre-established headings: Heading 1, 2, and 3.
+![image](https://github.com/usfsoar/wiki/assets/138618297/7a60f87b-1080-4877-bf92-caf8fdc44d20)
+The appropriate use of these is outlined below.
+
+Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with 
