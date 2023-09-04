@@ -8,8 +8,6 @@ Within the template there are three pre-established headings: Heading 1, 2, and 
 
 The appropriate use of these is outlined below.
 
-Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.) 
-
-Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.)
-
-Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.)
+* Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.) 
+* Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.)
+* Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.)
