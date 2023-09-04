@@ -74,6 +74,8 @@ Like the figure, the table is center-aligned to the current section it is in. Al
 
 **IMPORTANT!!!!** Give the table label the "Heading 5" style, as this will let you filter a table of contents to selectively show just table labels and really helps to create a Table of Tables (NASA has pushed very hard for us to include this recently).
 
+# Creating tables
+
 To create the tables, there is some nuance as Google Sheets is used to format the tables. The table template is available here: https://docs.google.com/spreadsheets/d/1V0ysT_LBcUg_MSPN1w3z7lF7kCRd7LFpQOFb5Kx9s3U/edit?usp=sharing
 
 Each document should have its own dedicated Google Sheets file for its tables. To create a new table, open the Sheets page for that document. Use one of the existing tables to create a copy for the new table. Then, fill in the able, editing the template as necessaary to fit the information you need to include (just keep it neat). You can then click-and-drag your cells, and paste directly to the document with the option to link the table to the Sheets page. 
