@@ -2,7 +2,7 @@ NSL documentation is a key component of the scoring rubric within the NSL compet
 
 # General formatting
 
-USF SOAR formatting follows typical format conventions. This includes:
+USF SOAR formatting follows typical format conventions. These should be the defaults in the template document, but it is good to double check if the format seems off. These conventions include:
 * 12 point body text size
 * 1.5 line spacing
 * 0.5" margins (left and right)
