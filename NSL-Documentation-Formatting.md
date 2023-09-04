@@ -11,5 +11,4 @@ The appropriate use of these is outlined below.
 * Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with numbers (1, 2, 3 etc.) 
 * Heading 2: This is used for the "Section" bullet point. In SOAR formatting, these points are labeled with lowercase letters (a, b, c etc.)
 * Heading 3: This is used for the "Subsection" bullet point. In SOAR formatting, these points are labeled with Roman numerals (i, ii, iii etc.)
-
-All body text is written in the "Normal Text" style.
+* All body text is written in the "Normal Text" style.
