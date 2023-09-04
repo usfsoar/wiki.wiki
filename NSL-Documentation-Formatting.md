@@ -1,5 +1,15 @@
 NSL documentation is a key component of the scoring rubric within the NSL competition. Beyond the necessity to net higher document grades, it is good practice to establish and utilize a standard format of written documentation. This wiki page will outline the guidelines to this, using the 2023-24 NASA Student Launch proposal as a guideline. This document was prepared using Google Docs, although later development of a LaTeX format would be ideal. The Google Docs template is available at https://docs.google.com/document/d/1MSv2ST7p-0ZJ38n92nHK9HGyZPMGiPsUaUg6IS0WpWU/edit?usp=sharing and you may create a copy and start your own document.
 
+# General formatting
+
+USF SOAR formatting follows typical format conventions. This includes:
+* 12 point body text size
+* 1.5 line spacing
+* 0.5" margins (left and right)
+* 1" margins (top and bottom)
+* Page number in bottom right corner (cover page omits page number)
+* A table of contents is included in the template and auto-updates using Doc's ToC feature. The ToC will include anything under a Header style (covered in a later section)
+
 # Use of header labels
 
 Within the template there are three pre-established headings: Heading 1, 2, and 3.
