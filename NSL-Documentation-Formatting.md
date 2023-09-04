@@ -35,4 +35,5 @@ In the NSL handbook, NASA will outline what needs to be included in each documen
 
 In the above screenshot, there are 3 notes made.
 
-1. 
+The NSL outline gives some indication as to how the parent/section/subsection layout should exist. The first Parent point is "General Information", which we include on the document on the right hand side
+
