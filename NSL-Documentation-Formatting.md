@@ -10,7 +10,7 @@ USF SOAR formatting follows typical format conventions. This includes:
 * Page number in bottom right corner (cover page omits page number)
 * A table of contents is included in the template and auto-updates using Doc's ToC feature. The ToC will include anything under a Header style (covered in a later section)
 
-# Use of header labels
+# Use of heading styles
 
 Within the template there are three pre-established headings: Heading 1, 2, and 3.
 
@@ -26,3 +26,5 @@ The appropriate use of these is outlined below.
 The template shows the appropriate use of header and body text styles below:
 
 ![image](https://github.com/usfsoar/wiki/assets/138618297/22117a11-d32e-4bd7-95ef-a9e3a5299e98)
+
+# Using heading styles to match NSL document outlines
