@@ -41,3 +41,7 @@ In the above screenshot, there are 3 notes made.
 3. The following points ARE indicative of content that is required on the document. We add sections here under the parent point to reflect this. Points d-h are grouped under "Team information" while point i is given its own section (below). Since there is no further breakdown of the content, the body text is directly under a section heading style rather than a subsection heading style.
 
 ![image](https://github.com/usfsoar/wiki/assets/138618297/55d75877-5431-4ac2-998e-67798e175450)
+
+# Figure formatting
+
+# Table formatting
