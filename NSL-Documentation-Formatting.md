@@ -3,7 +3,9 @@ NSL documentation is a key component of the scoring rubric within the NSL compet
 # Use of header labels
 
 Within the template there are three pre-established headings: Heading 1, 2, and 3.
+
 ![image](https://github.com/usfsoar/wiki/assets/138618297/7a60f87b-1080-4877-bf92-caf8fdc44d20)
+
 The appropriate use of these is outlined below.
 
 Heading 1: This is used for the "Parent" bullet point. In SOAR formatting, these points are labeled with 
