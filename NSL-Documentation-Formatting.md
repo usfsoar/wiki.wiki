@@ -44,11 +44,7 @@ In the above screenshot, there are 3 notes made.
 
 # Figure formatting
 
-Figures follow standard IEEE formatting regarding the figure label. This means, the figure is labeled like this:
-
-Fig. X: Figure description.
-
-Below is an example of a correctly labeled figure.
+Figures follow standard IEEE formatting regarding the figure label. Below is an example of a correctly labeled figure.
 
 ![image](https://github.com/usfsoar/wiki/assets/138618297/c5acd5b4-8416-4b6f-bc33-d109c8cabffe)
 
@@ -58,5 +54,6 @@ Some common mistakes are:
 * Omitting the period after the figure description.
 * Giving the figure description title case (the figure label is essentially a sentence, so give it sentence case capitalization)
 
+Note that the figure is center-aligned with the indentation of the current section, and NOT center-aligned with respect to the entire page. If the figure is too large to fit with the section indentation, you may slide the indent ruler to create space. Honestly, do this at your own discretion and just make it look neat.
 
 # Table formatting
