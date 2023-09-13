@@ -1,1 +1,1 @@
-How to wiki
+Tutorial on how to use the Github Wiki feature effectively
