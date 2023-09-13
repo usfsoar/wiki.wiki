@@ -5,6 +5,7 @@
 **Tutorials**
 * [Router Setup](https://github.com/usfsoar/wiki/wiki/HDM-Router-First%E2%80%90time-Setup)
 * [Documentation Format](https://github.com/usfsoar/wiki/wiki/NSL-Documentation-Formatting)
+* [How to Wiki]()
 
 **SubTeams**
 
@@ -14,5 +15,5 @@
 
 **Rockets and Projects**
 
-* [Bullseye 22-23]()
+* [Bullseye 22-23](https://github.com/usfsoar/wiki/wiki/How-to-wiki)
 * [23-24]()
