@@ -8,9 +8,9 @@
 
 **SubTeams**
 
-* [Aerostructures]
-* [Recovery]
-* [Payload]
+* [Aerostructures](https://github.com/usfsoar/wiki/wiki/Aerostructures)
+* [Recovery](https://github.com/usfsoar/wiki/wiki/Recovery)
+* [Payload](https://github.com/usfsoar/wiki/wiki/Payload)
 
 **Rockets and Projects**
 
