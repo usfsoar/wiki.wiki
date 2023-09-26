@@ -15,6 +15,6 @@
 
 **Rockets and Projects**
 
-* [Bullseye 22-23](https://github.com/usfsoar/wiki/wiki/How-to-wiki)
+* [Bullseye 22-23]()
 * [23-24]()
 
