@@ -6,7 +6,7 @@
 * [Router Setup](https://github.com/usfsoar/wiki/wiki/HDM-Router-First%E2%80%90time-Setup)
 * [Documentation Format](https://github.com/usfsoar/wiki/wiki/NSL-Documentation-Formatting)
 * [How to Wiki](https://github.com/usfsoar/wiki/wiki/How-to-wiki)
-* [Resin Printing]
+[Resin Printing](https://github.com/usfsoar/wiki/wiki/Resin-Printing)
 
 **SubTeams**
 
