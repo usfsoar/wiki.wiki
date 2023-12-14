@@ -53,5 +53,5 @@ sudo python3 -m pip install {library name}
 ```
 Once that is done test it by running your program as sudo, not the user. If it works then probably the automated script will now work too
 
-### Docs by
+## Documented By
 Alvaro J Lazaro, MTFBWY
