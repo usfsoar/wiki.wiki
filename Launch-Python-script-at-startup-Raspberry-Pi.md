@@ -1,4 +1,4 @@
-Aight, as a team we have googled this way too much, so here is the definitive version. We base ourselves [this tutorial](https://www.instructables.com/Raspberry-Pi-Launch-Python-script-on-startup/). However for future reference if it's down here is the overall logic:
+Aight, as a team we have googled this way too much, so here is the definitive version. We based ourselves [this tutorial](https://www.instructables.com/Raspberry-Pi-Launch-Python-script-on-startup/). However for future reference if it's down here is the overall logic:
 1. Create a shell script in the raspberry pi, call it `launcher.sh` the specific folder doesn't matter
 2. Type in something akin to the following (replace with your own program path and name):
 ```
@@ -52,3 +52,6 @@ So this one was a tricky one to figure out for me, but here is the gist of it: i
 sudo python3 -m pip install {library name}
 ```
 Once that is done test it by running your program as sudo, not the user. If it works then probably the automated script will now work too
+
+### Docs by
+Alvaro J Lazaro, MTFBWY
