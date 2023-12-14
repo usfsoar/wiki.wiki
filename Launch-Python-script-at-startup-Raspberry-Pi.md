@@ -29,10 +29,10 @@ cd /
 7. Save the file and exit
 8. Run `sudo reboot` to test out if it worked
 9. Connect back to your pi and go over this checklist to see if the automated run worked:
-> - [ ] CD into the logs folder you created earlier, is there a file named cronlog?
-> - [ ] Inspect the cronlog file, did your shell script print a date?
-> - [ ] do you see in the log that your python program started running?
-> - [ ] Do the logs report a clean run without any exceptions due to libraries?
+- [ ] CD into the logs folder you created earlier, is there a file named cronlog?
+- [ ] Inspect the cronlog file, did your shell script print a date?
+- [ ] do you see in the log that your python program started running?
+- [ ] Do the logs report a clean run without any exceptions due to libraries?
 10. If any of the above didn't go through keep reading, else: congratulations! you managed to get a python script running on a raspberry pi automatically at startup
 
 ## Handling Issues
