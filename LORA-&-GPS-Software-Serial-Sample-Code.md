@@ -1,6 +1,6 @@
 ## LORA Transceiver, GPS and Software Serial
 
-A maybe common approach to creating a GPS transceiver would be to connect both a LoRa module and a GPS module to the same microcontroller and constantly have the GPS and Lora alternate the times they're listening:
+A maybe common approach to creating a GPS transceiver would be to connect both a LoRa module and a GPS module to the same microcontroller and constantly have the GPS and Lora alternate the times they're listening (using the software serial):
 ```mermaid
 flowchart LR
 gps -- Listen at every <br> EVEN loop count --- m{{microcontroller}}
