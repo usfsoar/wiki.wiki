@@ -9,7 +9,7 @@ A maybe common approach to creating a GPS transceiver would be to connect both a
 6. Relay back the information to the LoRa from the global GPS string
 
 Here is some code for reference: (mySerial is the GPS software serial)
-```
+```c++
 void loop() {
   if(!gps_focus){
     lora.listen();  
