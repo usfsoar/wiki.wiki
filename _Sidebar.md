@@ -21,5 +21,5 @@
 
 ## Code reference
 - [LORA Hardware Serial Sample](https://github.com/usfsoar/wiki/wiki/LORA-Hardware-Serial-Sample-Code)
-- [Launch python script at startup](https://github.com/usfsoar/wiki/wiki/Launch-Python-script-at-startup-Raspberry-Pi)
+- [Launch Script at Raspberry Pi Startup](https://github.com/usfsoar/wiki/wiki/Launch-Python-script-at-startup-Raspberry-Pi)
 - [LORA & GPS Software Serial Sample](https://github.com/usfsoar/wiki/wiki/LORA-&-GPS-Software-Serial-Sample-Code)
