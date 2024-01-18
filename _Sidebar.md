@@ -20,4 +20,4 @@
 * [23-24]()
 
 ## Code reference
-- [LORA Hardware Serial Sample] (https://github.com/usfsoar/wiki/wiki/LORA-Hardware-Serial-Sample-Code)
+- [LORA Hardware Serial Sample](https://github.com/usfsoar/wiki/wiki/LORA-Hardware-Serial-Sample-Code)
