@@ -1,7 +1,7 @@
 Aight, as a team we have googled this way too much, so here is the definitive version. We based ourselves [this tutorial](https://www.instructables.com/Raspberry-Pi-Launch-Python-script-on-startup/). However for future reference if it's down here is the overall logic:
 1. Create a shell script in the raspberry pi, call it `launcher.sh` the specific folder doesn't matter
 2. Type in something akin to the following (replace with your own program path and name):
-```
+```powershell
 #!/bin/sh
 # launcher.sh
 # Echo date and time
