@@ -18,7 +18,7 @@ Notable Features: WiFi, Bluetooth
 
 Link for further information: https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/ 
 
-Vendors: 
+Vendors (average price ~$12): 
 
 [Digikey](https://www.digikey.com/en/products/detail/seeed-technology-co.,-ltd/113991114/19285530?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Low%20ROAS%20Categories&utm_term=&utm_content=&utm_id=go_cmp-20243063506_adg-_ad-__dev-c_ext-_prd-19285530_sig-Cj0KCQjwgrO4BhC2ARIsAKQ7zUnj0-EiPm2sCEeGugqWRUlrVuPev1tV4eXWFypm6tdmdJATtQyr5aoaAjiqEALw_wcB&gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUnj0-EiPm2sCEeGugqWRUlrVuPev1tV4eXWFypm6tdmdJATtQyr5aoaAjiqEALw_wcB) - $7.49
 
@@ -45,7 +45,7 @@ Notable Features: WiFi, Bluetooth, 3.7V battery connector
 
 Link for further information: https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/
 
-Vendors:
+Vendors (average price ~$7.50):
 
 [Amazon](https://www.amazon.com/Seeed-Studio-XIAO-ESP32C3-Microcontroller/dp/B0B94JZ2YF/ref=asc_df_B0B94JZ2YF/?tag=hyprod-20&linkCode=df0&hvadid=693601922380&hvpos=&hvnetw=g&hvrand=7727941615370677954&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-1868592099289&mcid=72b6a39f01243f90839a6151057a3d9f&th=1) - $9.90
 
@@ -71,7 +71,7 @@ Notable Features: Keyboard and Mouse Classes
 
 Link for further information: https://docs.arduino.cc/hardware/micro/#features 
 
-Vendors:
+Vendors (average price ~$16):
 
 [Arrow](https://www.arrow.com/en/products/a000093/arduino-corporation?gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUkj8gVF-HfYked9Uc0SJNCKjbgZbhqQtMTfkhwCUT_OIVO5_M0zBWUaApUaEALw_wcB&gclsrc=aw.ds) - $7.22
 
@@ -97,7 +97,7 @@ Notable Features: WiFi, Bluetooth
 
 Link for further information: https://docs.arduino.cc/hardware/nano/ 
 
-Vendors:
+Vendors (average price ~$10):
 
 [Arduino](https://store-usa.arduino.cc/products/arduino-nano-every?gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUnLBcc8WBo5yc-IKc1O3OZ0PGZknOEL-AW8VRMsnZ8PqZqlAaKpy2waAk6cEALw_wcB) - $13.70
 
@@ -123,7 +123,7 @@ Notable Features: Smallest Arduino Board
 
 Link for further information: https://www.theengineeringprojects.com/2020/12/introduction-to-arduino-pico.html
 
-Vendors:N/A
+Vendors: N/A
 
  
 _________________________________________________________________________________________________________________________________________________________
@@ -148,7 +148,7 @@ Notable Features: Battery Adapter
 
 Link for further information: https://docs.arduino.cc/hardware/uno-rev3/#tech-specs 
 
-Vendors: 
+Vendors (average price ~$25): 
 
 [Arduino](https://store-usa.arduino.cc/products/arduino-uno-rev3?gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUk1tQi7EMgWTqGBmmCU24MNozYkRL2DlaItoPb4mYDB3a-K6gaNbysaAhEKEALw_wcB) - $27.60
 
