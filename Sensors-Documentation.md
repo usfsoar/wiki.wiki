@@ -20,6 +20,12 @@ VIN: 3.3V-5V
 
 Links For more information: https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview 
 
+Links For Code and Library Documentation: https://github.com/adafruit/Adafruit_BNO055/tree/master 
+
+Link For IMU Code From SOAR Classes Files (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/soar_imu.cpp
+
+Link For IMU Code From SOAR Classes Files (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/soar_imu.h 
+
 Vendors (average price ~$35): 
 
 [Adafruit](https://www.adafruit.com/product/2472) - $34.95
@@ -45,6 +51,10 @@ Links for more information: https://learn.adafruit.com/adafruit-bmp388-bmp390-bm
 
 Links For Code and library Documentation: https://adafruit.github.io/Adafruit_BMP3XX/html/index.html
 
+Link For Barometer Code From Classes Files (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/soar_barometer.cpp 
+
+Link For Barometer Code From Classes Files (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/soar_barometer.h 
+
 Vendors (average price ~$12): 
 
 [Amazon](https://www.amazon.com/Precision-Barometric-Pressure-Altimeter-Arduino/dp/B08SQ7RCSV/ref=asc_df_B08SQ7RCSV/?tag=hyprod-20&linkCode=df0&hvadid=693507718463&hvpos=&hvnetw=g&hvrand=14927004560401347581&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-1395869138835&psc=1&mcid=92896af62b473fe6930ef22133d6d7b4) - $14.90
@@ -68,7 +78,9 @@ Power Requirements:
 
 Vin: 3V-5.5V, 20 mA (25 mA for tracking)
 
-Links for more information: https://learn.adafruit.com/adafruit-ultimate-gps-featherwing/overview 
+Links for more information: https://learn.adafruit.com/adafruit-ultimate-gps-featherwing/overview
+
+Links For Code and Library Documentation:  
 
 Vendors (average price ~$24.50): 
 
