@@ -43,6 +43,8 @@ Vin: 3V-5V
 
 Links for more information: https://learn.adafruit.com/adafruit-bmp388-bmp390-bmp3xx/overview
 
+Links For Code and library Documentation: https://adafruit.github.io/Adafruit_BMP3XX/html/index.html
+
 Vendors (average price ~$12): 
 
 [Amazon](https://www.amazon.com/Precision-Barometric-Pressure-Altimeter-Arduino/dp/B08SQ7RCSV/ref=asc_df_B08SQ7RCSV/?tag=hyprod-20&linkCode=df0&hvadid=693507718463&hvpos=&hvnetw=g&hvrand=14927004560401347581&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-1395869138835&psc=1&mcid=92896af62b473fe6930ef22133d6d7b4) - $14.90
