@@ -80,7 +80,11 @@ Vin: 3V-5.5V, 20 mA (25 mA for tracking)
 
 Links for more information: https://learn.adafruit.com/adafruit-ultimate-gps-featherwing/overview
 
-Links For Code and Library Documentation:  
+Links For Code and Library Documentation: https://docs.circuitpython.org/projects/gps/en/latest/api.html | https://github.com/adafruit/Adafruit_GPS
+
+Links For SOAR GPS Code from Class Repository (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_gps.cpp
+
+Links For SOAR GPS Code from Class Repository (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_gps.h 
 
 Vendors (average price ~$24.50): 
 
@@ -105,6 +109,12 @@ Power Requirements: 3.3V, 20 mA
 
 Links for more information: https://learn.adafruit.com/flora-wearable-gps/overview
 
+Links For Code and Library Documentation: https://docs.circuitpython.org/projects/gps/en/latest/api.html | https://github.com/adafruit/Adafruit_GPS
+
+Links For SOAR GPS Code from Class Repository (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_gps.cpp
+
+Links For SOAR GPS Code from Class Repository (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_gps.h 
+
 Vendors: 
 
 [Jameco](https://www.jameco.com/z/1059-Adafruit-Industries-Flora-Wearable-Ultimate-Gps-Module_2503887.html?srsltid=AfmBOoqgokX4-Ejd5rkKqZqo01Bs-0dbSieuPgPhb4LtD2Q8sCddwOnO) - $28.15
@@ -115,11 +125,19 @@ Component Name: Reyax LoRa RYLR998
 
 Operating Frequency: 820-960 Mhz
 
+Chip: SemTech SX1276
+
 Main Connection Type: UART
 
 Power Requirement: 2.3V-3.6V (power-saving mode: 0.06-5.5 mA, sleep mode: 10 µA, receive mode: 17.5 mA, Transmit Mode: 140 mA)
 
 Links for further information: https://reyax.com/products/RYLR998
+
+Links For Code and Library Documentation: https://github.com/technolabelectronics/Reyax-RYLR998-LoRa-Module-with-Arduino.
+
+Links For SOAR LORA Code from Class Repository (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_Lora.cpp
+
+Links For SOAR LORA Code from Class Repository (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_Lora.cpp
 
 Vendors (average price ~$12):
 
@@ -131,11 +149,20 @@ Component Name: Reyax LoRa RYLR498
 
 Operating Frequency: 390-525 Mhz
 
+Chip: SemTech SX1276
+
 Main Connection Type: UART
 
 Power Requirement: 2.3V-3.6V (power-saving mode: 0.06-5.5 mA, sleep mode: 10 µA, receive mode: 17.5 mA, Transmit Mode: 140 mA)
 
 Links for further information: https://reyax.com/products/RYLR498
+
+Links For Code and Library Documentation: https://github.com/technolabelectronics/Reyax-RYLR998-LoRa-Module-with-Arduino.
+
+Links For SOAR LORA Code from Class Repository (CPP): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_Lora.cpp
+
+Links For SOAR LORA Code from Class Repository (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_Lora.cpp
+
 
 Vendors (average price ~$12.60):
 
@@ -153,11 +180,15 @@ Power Requirement: 3V-5V
 
 Links for further information: https://learn.adafruit.com/adafruit-rfm69hcw-and-rfm96-rfm95-rfm98-lora-packet-padio-breakouts
 
+Links For Code and Library Documentation: https://github.com/epsilonrt/RadioHead | https://docs.arduino.cc/libraries/radiohead/
+
 Vendors (average price ~$21):
 
 [Jameco](https://www.jameco.com/z/3073-Adafruit-Industries-Adafruit-Rfm96W-Lora-Radio-Transceiver-Breakout-433-MHz-Radiofruit_2512055.html?srsltid=AfmBOopdsEKPfU50CfpqDNbeT8JC7nmpuKJM1bJDX54sd6ZzUFM3LJD5) - $22.95
 
 [Adafruit](https://www.adafruit.com/product/3072) - $19.95
+
+
 
 
 
