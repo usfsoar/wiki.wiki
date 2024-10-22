@@ -1,5 +1,5 @@
 # SOAR_IMU
-This is for the IMU (Integrated Motion Unit) that SOAR uses. This is the Adafruit BNO055 that uses the [Adafruit BNO055 Library](https://github.com/adafruit/Adafruit_BNO055).
+This is for the IMU (Integrated Motion Unit) that SOAR uses. This is the Adafruit BNO055 that uses the [Adafruit BNO055 Library](https://github.com/adafruit/Adafruit_BNO055), built on v1.6.3.
 
 
 Initializes the instance of the IMU sensor.
