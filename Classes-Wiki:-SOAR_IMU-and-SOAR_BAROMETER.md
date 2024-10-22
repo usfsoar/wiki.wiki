@@ -3,7 +3,8 @@ This is for the IMU (Integrated Motion Unit) that SOAR uses. This is the Adafrui
 
 
 Initializes the instance of the IMU sensor.
-### Parameters
+### SOAR_IMU
+#### Parameters
 ```
 SOAR_IMU <string>;
 ```
