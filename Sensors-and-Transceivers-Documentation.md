@@ -29,8 +29,6 @@ Link For IMU Code From SOAR Classes Files (h): https://github.com/usfsoar/NSL_24
 Vendors (average price ~$35): 
 
 [Adafruit](https://www.adafruit.com/product/2472) - $34.95
-
-[Electromaker](https://www.electromaker.io/shop/product/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055?gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUnbvZiZzW4Qu4MIDoywCEmJP0gZZOD4BgpeNf1i89V6LWterwqbFN4aAqV9EALw_wcB) - $34.95
 _________________________________________________________________________________________________________________________________________________________
 Component Name: Adafruit BMP390
 
@@ -57,9 +55,9 @@ Link For Barometer Code From Classes Files (h): https://github.com/usfsoar/NSL_2
 
 Vendors (average price ~$12): 
 
-[Amazon](https://www.amazon.com/Precision-Barometric-Pressure-Altimeter-Arduino/dp/B08SQ7RCSV/ref=asc_df_B08SQ7RCSV/?tag=hyprod-20&linkCode=df0&hvadid=693507718463&hvpos=&hvnetw=g&hvrand=14927004560401347581&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-1395869138835&psc=1&mcid=92896af62b473fe6930ef22133d6d7b4) - $14.90
+[Amazon](https://www.amazon.com/Precision-Barometric-Pressure-Altimeter-Arduino/dp/B08SQ7RCSV/) - $14.90
 
-[Adafruit](https://www.adafruit.com/product/4816?gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUnff94Hn0Jc3cAVdrmlFVmfLjfKSHPT-JITaqOTrw-bECR4HKYGoUwaAmeQEALw_wcB) - $10.95
+[Adafruit](https://www.adafruit.com/product/4816) - $10.95
 _________________________________________________________________________________________________________________________________________________________
 Component Name: Adafruit Ultimate GPS Featherwing
 
@@ -90,7 +88,7 @@ Vendors (average price ~$24.50):
 
 [Adafruit](https://www.adafruit.com/product/3133) - $24.95
 
-[Amazon](https://www.amazon.com/Adafruit-3133-Ultimate-GPS-FeatherWing/dp/B01G00Q5HA/ref=asc_df_B01G00Q5HA/?tag=hyprod-20&linkCode=df0&hvadid=693620629591&hvpos=&hvnetw=g&hvrand=15906098869776842611&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-783107680000&psc=1&mcid=60dbc78b567e3dbfbdc502835a48f896) - $24.21
+[Amazon](https://www.amazon.com/Adafruit-3133-Ultimate-GPS-FeatherWing/dp/B01G00Q5HA/) - $24.21
 _________________________________________________________________________________________________________________________________________________________
 Component Name: Adafruit Ultimate GPS Flora
 
@@ -115,9 +113,7 @@ Links For SOAR GPS Code from Class Repository (CPP): https://github.com/usfsoar/
 
 Links For SOAR GPS Code from Class Repository (h): https://github.com/usfsoar/NSL_24-25_EECS/blob/main/Classes/SOAR_gps.h 
 
-Vendors: 
-
-[Jameco](https://www.jameco.com/z/1059-Adafruit-Industries-Flora-Wearable-Ultimate-Gps-Module_2503887.html?srsltid=AfmBOoqgokX4-Ejd5rkKqZqo01Bs-0dbSieuPgPhb4LtD2Q8sCddwOnO) - $28.15
+Vendor: 
 
 [Adafruit](https://www.adafruit.com/product/1059) - $24.95
 _________________________________________________________________________________________________________________________________________________________
@@ -141,7 +137,7 @@ Links For SOAR LORA Code from Class Repository (h): https://github.com/usfsoar/N
 
 Vendors (average price ~$12):
 
-[Amazon](https://www.amazon.com/REYAX-RYLR998-Interface-Antenna-Transceiver/dp/B099RM1XMG/ref=asc_df_B099RM1XMG/?tag=hyprod-20&linkCode=df0&hvadid=693369603354&hvpos=&hvnetw=g&hvrand=12976857027527301048&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9197978&hvtargid=pla-1650422690854&psc=1&mcid=48de169924903fca9c1e0a6224f5e343) - $12.60
+[Amazon](https://www.amazon.com/REYAX-RYLR998-Interface-Antenna-Transceiver/dp/B099RM1XMG/) - $12.60
 
 [Lemos](https://lemosint.com/product/rylr998-m4/) - $11.99
 _________________________________________________________________________________________________________________________________________________________
@@ -166,7 +162,7 @@ Links For SOAR LORA Code from Class Repository (h): https://github.com/usfsoar/N
 
 Vendors (average price ~$12.60):
 
-[Amazon](https://reyax.com/products/RYLR498) - $12.60
+[Amazon](https://www.amazon.com/dp/B0BJK1BNJR) - $12.60
 
 [Digikey](https://www.digikey.com/en/products/detail/reyax/RYLR498/22237835) - $12.60
 _________________________________________________________________________________________________________________________________________________________
@@ -184,11 +180,9 @@ Links For Code and Library Documentation: https://github.com/epsilonrt/RadioHead
 
 Vendors (average price ~$21):
 
-[Jameco](https://www.jameco.com/z/3073-Adafruit-Industries-Adafruit-Rfm96W-Lora-Radio-Transceiver-Breakout-433-MHz-Radiofruit_2512055.html?srsltid=AfmBOopdsEKPfU50CfpqDNbeT8JC7nmpuKJM1bJDX54sd6ZzUFM3LJD5) - $22.95
-
 [Adafruit](https://www.adafruit.com/product/3072) - $19.95
 
-
+[Jameco](https://www.jameco.com/z/3073-Adafruit-Industries-Adafruit-Rfm96W-Lora-Radio-Transceiver-Breakout-433-MHz-Radiofruit_2512055.html?srsltid=AfmBOopdsEKPfU50CfpqDNbeT8JC7nmpuKJM1bJDX54sd6ZzUFM3LJD5) - $22.95
 
 
 
