@@ -29,7 +29,9 @@ Link For IMU Code From SOAR Classes Files (h): https://github.com/usfsoar/NSL_24
 Vendors (average price ~$35): 
 
 [Adafruit](https://www.adafruit.com/product/2472) - $34.95
-_________________________________________________________________________________________________________________________________________________________
+
+***
+
 Component Name: Adafruit BMP390
 
 Main Connection Type: I2C and SPI (Two versions of the same component)
@@ -58,7 +60,10 @@ Vendors (average price ~$12):
 [Amazon](https://www.amazon.com/Precision-Barometric-Pressure-Altimeter-Arduino/dp/B08SQ7RCSV/) - $14.90
 
 [Adafruit](https://www.adafruit.com/product/4816) - $10.95
-_________________________________________________________________________________________________________________________________________________________
+
+
+***
+
 Component Name: Adafruit Ultimate GPS Featherwing
 
 Main Connection Type: UART
@@ -89,7 +94,9 @@ Vendors (average price ~$24.50):
 [Adafruit](https://www.adafruit.com/product/3133) - $24.95
 
 [Amazon](https://www.amazon.com/Adafruit-3133-Ultimate-GPS-FeatherWing/dp/B01G00Q5HA/) - $24.21
-_________________________________________________________________________________________________________________________________________________________
+
+***
+
 Component Name: Adafruit Ultimate GPS Flora
 
 Main Connection Type: UART
@@ -116,7 +123,9 @@ Links For SOAR GPS Code from Class Repository (h): https://github.com/usfsoar/NS
 Vendor: 
 
 [Adafruit](https://www.adafruit.com/product/1059) - $24.95
-_________________________________________________________________________________________________________________________________________________________
+
+***
+
 Component Name: Reyax LoRa RYLR998
 
 Operating Frequency: 820-960 Mhz
@@ -140,7 +149,8 @@ Vendors (average price ~$12):
 [Amazon](https://www.amazon.com/REYAX-RYLR998-Interface-Antenna-Transceiver/dp/B099RM1XMG/) - $12.60
 
 [Lemos](https://lemosint.com/product/rylr998-m4/) - $11.99
-_________________________________________________________________________________________________________________________________________________________
+
+***
 Component Name: Reyax LoRa RYLR498
 
 Operating Frequency: 390-525 Mhz
@@ -165,7 +175,9 @@ Vendors (average price ~$12.60):
 [Amazon](https://www.amazon.com/dp/B0BJK1BNJR) - $12.60
 
 [Digikey](https://www.digikey.com/en/products/detail/reyax/RYLR498/22237835) - $12.60
-_________________________________________________________________________________________________________________________________________________________
+
+***
+
 Component Name: Adafruit RFM9600W
 
 Operating Frequency: 868-915 Mhz OR 433 Mhz (depends which version)
@@ -183,6 +195,12 @@ Vendors (average price ~$21):
 [Adafruit](https://www.adafruit.com/product/3072) - $19.95
 
 [Jameco](https://www.jameco.com/z/3073-Adafruit-Industries-Adafruit-Rfm96W-Lora-Radio-Transceiver-Breakout-433-MHz-Radiofruit_2512055.html?srsltid=AfmBOopdsEKPfU50CfpqDNbeT8JC7nmpuKJM1bJDX54sd6ZzUFM3LJD5) - $22.95
+
+***
+Component Name: microSD Card Reader
+
+[Purchase Link](https://www.amazon.com/Micro-Card-Module-Memory-Arduino/dp/B0BYXX3W2C)
+![image](https://github.com/user-attachments/assets/de1c46f6-c922-477f-a3ed-7c9f45c97af9)
 
 
 
