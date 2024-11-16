@@ -9,6 +9,10 @@ SPI and I2C PINs: I2C Pins #4 (SDA) and #5 (SCL) | SPI Pin #8 (SCK), #9 (MISO), 
 Pinout Diagram:
 
 ![image](https://github.com/user-attachments/assets/1b352f83-e116-42c0-a7ce-6d7ef35881d4)
+![image](https://github.com/user-attachments/assets/c3c49536-923a-474b-9056-0790ca4b4b3f)
+![image](https://github.com/user-attachments/assets/d3150010-f2fb-4643-9be9-c76abf6b179a)
+
+
 
 Number of Pins: 14 pins
 
